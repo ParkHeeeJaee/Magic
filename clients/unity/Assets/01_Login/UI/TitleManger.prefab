@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2487664558526526369
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3136860362133091449}
+  - component: {fileID: 2834748297023304638}
+  m_Layer: 0
+  m_Name: TitleManger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3136860362133091449
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2487664558526526369}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1317.2275, y: 0, z: -4602.92}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2834748297023304638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2487664558526526369}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27197909319b71f45b4b0f4a0f498b68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TitleManager
+  loadingPanel: {fileID: 0}
+  titleStartPanel: {fileID: 0}
+  titlePanel: {fileID: 0}
+  loginSelectPanel: {fileID: 0}
+  loginPanel: {fileID: 0}
+  characterSelectPanel: {fileID: 0}
+  loadingSlider: {fileID: 0}
+  slider_LoadingBar: {fileID: 0}
+  titleSlider_LoadingBar: {fileID: 0}
+  loadingValueText: {fileID: 0}
+  Text_LoadingValue: {fileID: 0}
+  titleText_LoadingValue: {fileID: 0}
+  loginSignUpButton: {fileID: 0}
+  guestLoginButton: {fileID: 0}
+  characterSelectButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  loginButtonsObject: {fileID: 0}
+  feedbackText: {fileID: 0}
+  debugStateText: {fileID: 0}
+  loadingDuration: 5
+  lobbySceneName: LobbyScene
+  feedbackDuration: 2
+  runnerPrefab: {fileID: 2382109156329011261, guid: b4bcaa96d80c99b4e9f1e1538ea01ad9,
+    type: 3}
+  uiLogin: {fileID: 0}

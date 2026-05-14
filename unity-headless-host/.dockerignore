@@ -1,0 +1,29 @@
+# 공통
+.git
+.gitignore
+*.md
+*.log
+*.tmp
+
+# Unity
+**/Library/
+**/Temp/
+**/bin/
+**/Builds/
+**/Logs/
+**/MemoryCaptures/
+
+# Unity 빌드 산출물
+Build/*
+!Build/LinuxServer/**   # 헤드리스 서버 산출물만 포함
+
+# IDE
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd

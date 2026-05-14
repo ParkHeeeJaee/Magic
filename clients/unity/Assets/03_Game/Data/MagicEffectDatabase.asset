@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 758449872d556a04f8ba7d88c26407b7, type: 3}
+  m_Name: MagicEffectDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Starter.ThirdPersonCharacter.MagicEffectDatabase
+  attack:
+    fire:
+      basic: {fileID: 7175665701719741078, guid: 64a3c71e1f5928f449dba1bc494de873,
+        type: 3}
+      enhanced: {fileID: 2574190364764540196, guid: 890b6eefdf8c05349a329211a966b67a,
+        type: 3}
+      critical: {fileID: 3640366370785465942, guid: 4df86b0354774a043a0a9a8ffd8a649b,
+        type: 3}
+    water:
+      basic: {fileID: 7015809079440366762, guid: 483ea44b1588eba4faca1e42ddc3ac59,
+        type: 3}
+      enhanced: {fileID: 7299838206169008699, guid: 43b38261661f94c408138203bfee4dc0,
+        type: 3}
+      critical: {fileID: 4744335309015032350, guid: e0030f2924325d74e81c204ea04fa8cb,
+        type: 3}
+    wind:
+      basic: {fileID: 6070263744332771943, guid: 5ac8a2c85c587f94789fbb28048558a5,
+        type: 3}
+      enhanced: {fileID: 6595282018247789108, guid: 6b2bc82513367a74ea7cf8d367245a08,
+        type: 3}
+      critical: {fileID: 8699858468225111263, guid: e6a5b883a12a4624b97d825734288ca3,
+        type: 3}
+    ice:
+      basic: {fileID: 3742201975255865789, guid: 7b9f83217b04a32458bc85a9249ffb43,
+        type: 3}
+      enhanced: {fileID: 4038121563916466951, guid: a6c6b690a12b3104280a378d75ae12e6,
+        type: 3}
+      critical: {fileID: 3049512194806965537, guid: fa9fa86f965b22344a8c885c6ad7fed8,
+        type: 3}
+    light:
+      basic: {fileID: 7834434380170384362, guid: 2a86bc85aa46c64439c3d3fd974d49fa,
+        type: 3}
+      enhanced: {fileID: 3601733078651399061, guid: 9b5db34001c021c4f81021851e0bb10d,
+        type: 3}
+      critical: {fileID: 6252130925861768005, guid: fadc50a8a4a7bab42a09efde31ceb69f,
+        type: 3}
+    dark:
+      basic: {fileID: 5337905985522618565, guid: 95adea5c6c35d294bbd242dcd87bbb80,
+        type: 3}
+      enhanced: {fileID: 7339378960840944580, guid: a297eb7d0aa0def41af6482d6c8d16bc,
+        type: 3}
+      critical: {fileID: 2751854997471720246, guid: 184d3bafbfa6eae4ea9f99aba68096a6,
+        type: 3}
+    grass:
+      basic: {fileID: 18247218307178129, guid: be0627a75aeab434aba681e20056ba4a, type: 3}
+      enhanced: {fileID: 2383282290396176996, guid: a7fa42b8d0fb2764db0da338e341edd8,
+        type: 3}
+      critical: {fileID: 6032634837286873115, guid: 9368210373b5b3b48933d33a82f6495a,
+        type: 3}
+    none:
+      basic: {fileID: 3352391191284423565, guid: 9571e0e1b1e65834cbba759493c171d3,
+        type: 3}
+      enhanced: {fileID: 3352391191284423565, guid: 9571e0e1b1e65834cbba759493c171d3,
+        type: 3}
+      critical: {fileID: 3352391191284423565, guid: 9571e0e1b1e65834cbba759493c171d3,
+        type: 3}
+  defense:
+    none:
+      effect: {fileID: 6424583148328831481, guid: 05d836136d14d1540baa4cca95b3f404,
+        type: 3}
+  buff:
+    none:
+      effect: {fileID: 1427890211356411472, guid: 94ef7a0437cbabb4eaa50043085fa8c2,
+        type: 3}
+  heal:
+    none:
+      effect: {fileID: 9017484664307500583, guid: 013782564da63084686aeaad538f6f83,
+        type: 3}
+  failure:
+    none:
+      failure: {fileID: 3352391191284423565, guid: 9571e0e1b1e65834cbba759493c171d3,
+        type: 3}
+      criticalFailure: {fileID: 3654741155788002110, guid: ac8053bb68b7997419467a34b74fb975,
+        type: 3}

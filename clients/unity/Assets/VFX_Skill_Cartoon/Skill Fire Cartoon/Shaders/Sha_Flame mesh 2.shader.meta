@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 0038d971a27e202499602c30efda1869
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _Flame: {fileID: 2800000, guid: 6f39b8311bcda2c49ba60a3572c45826, type: 3}
+  - _Flame2: {fileID: 2800000, guid: 2de9234db0d769e428160ea817148dee, type: 3}
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248755
+  packageName: Cartoon VFX_URP
+  packageVersion: 1.0
+  assetPath: Assets/VFX_Skill_Cartoon/Skill Fire Cartoon/Shaders/Sha_Flame mesh 2.shader
+  uploadId: 569390

@@ -1,0 +1,21 @@
+# 공통
+.git
+.gitignore
+*.md
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+
+# .NET 빌드 산출물
+**/bin/
+**/obj/

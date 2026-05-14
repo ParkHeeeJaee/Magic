@@ -1,0 +1,51 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# 문서/로그
+*.md
+*.log
+*.tmp
+
+# Unity
+**/Library/
+**/Temp/
+**/bin/
+**/Builds/
+**/Logs/
+**/MemoryCaptures/
+
+# Unity 빌드 산출물
+Build/**                  # 먼저 전체 제외
+!Build/                   # Build 폴더 자체는 포함
+!Build/LinuxServer/       # LinuxServer 빌드만 포함
+!Build/LinuxServer/**
+
+# IDE
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+
+# OS
+.DS_Store
+Thumbs.db
+
+# .NET 빌드 산출물
+**/bin/
+**/obj/
+
+# 도커 볼륨/로컬 데이터
+host-logs/
+certs/
+mysql_data/
+redis_data/
+**/jenkins_home/
+infra/compose/letsencrypt/
+infra/compose/certbot/

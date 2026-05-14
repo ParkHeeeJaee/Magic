@@ -1,0 +1,17 @@
+services:
+  nginx:
+    entrypoint: []
+    command: ["nginx","-g","daemon off;"]
+    volumes:
+      - ./nginx/conf:/etc/nginx/conf.d:ro
+      - ./nginx/html:/usr/share/nginx/html:ro
+      - ./certs:/etc/letsencrypt
+    ports:
+      - "80:80"
+      - "443:443"
+
+  jenkins:
+    # 서브패스(/jenkins)로 동작하도록
+    image: jenkins/jenkins:lts-jdk17
+    environment:
+      - JENKINS_OPTS=--prefix=/jenkins

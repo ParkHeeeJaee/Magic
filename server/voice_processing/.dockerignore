@@ -1,0 +1,11 @@
+# 공통
+.git
+.gitignore
+*.md
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+tests/

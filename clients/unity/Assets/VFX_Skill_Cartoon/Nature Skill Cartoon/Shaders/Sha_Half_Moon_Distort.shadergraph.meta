@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 00a72eb659ebe964bbe65bece1b919f1
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248755
+  packageName: Cartoon VFX_URP
+  packageVersion: 1.0
+  assetPath: Assets/VFX_Skill_Cartoon/Nature Skill Cartoon/Shaders/Sha_Half_Moon_Distort.shadergraph
+  uploadId: 569390

@@ -1,0 +1,33 @@
+{
+  "model_name": "klue/roberta-small",
+  "max_len": 160,
+  "use_coh": true,
+  "attr_names": [
+    "dark",
+    "fire",
+    "grass",
+    "ground",
+    "ice",
+    "light",
+    "metal",
+    "none",
+    "thunder",
+    "water",
+    "wind"
+  ],
+  "act_names": [
+    "attack",
+    "buff",
+    "defense",
+    "heal",
+    "meaningless"
+  ],
+  "coh_names": [
+    "incoherent",
+    "coherent"
+  ],
+  "coh_threshold": 0.30000000000000004,
+  "text_col": "text",
+  "act_weight": 2.0,
+  "coh_weight": 1.0
+}

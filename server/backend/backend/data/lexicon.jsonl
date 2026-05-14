@@ -1,0 +1,794 @@
+{"lemma": "ᆫ다", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "ᆯ래", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "가", "pos": "VV", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "가련", "pos": "XR", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "가로막", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 4, "style_weights": {}}
+{"lemma": "가르", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 2, "style_weights": {}}
+{"lemma": "가리", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {"meaning_suppression": 0.2, "meaning_protection": 0.4}}
+{"lemma": "가시", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 3, "style_weights": {}}
+{"lemma": "가열", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 4, "style_weights": {}}
+{"lemma": "가장", "pos": "MAG", "style_tags": ["diction_superlative"], "base_score": 0,"style_weights": {}}
+{"lemma": "가지", "pos": "VV", "style_tags": ["meaning_possession"], "base_score": 2, "style_weights": {}}
+{"lemma": "가호", "pos": "NNG", "style_tags": ["meaning_blessing"], "base_score": 5, "style_weights": {}}
+{"lemma": "각성", "pos": "NNG", "style_tags": ["meaning_awakening"], "base_score": 5, "style_weights": {}}
+{"lemma": "간절히", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 3, "style_weights": {}}
+{"lemma": "갈라지", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "감싸", "pos": "VV", "style_tags": ["meaning_protection"], "base_score": 5, "style_weights": {}}
+{"lemma": "갑룡왕", "pos": "NNP", "style_tags": ["meaning_nonhumanoid"], "base_score": 1, "style_weights": {}}
+{"lemma": "갑옷", "pos": "NNG", "style_tags": ["meaning_protection", "elements_metal"], "base_score": 4, "style_weights": {}}
+{"lemma": "강하", "pos": "VA", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "같", "pos": "VA", "style_tags": ["diction_comparative"], "base_score": 1, "style_weights": {}}
+{"lemma": "갤럭시", "pos": "NNP", "style_tags": ["nature_sky"], "base_score": 2, "style_weights": {}}
+{"lemma": "갱", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "거", "pos": "NNB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "거대", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "거대", "pos": "XR", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "거두", "pos": "VV", "style_tags": ["meaning_possession"], "base_score": 4, "style_weights": {}}
+{"lemma": "거라", "pos": "EF", "style_tags": ["diction_imperative"], "base_score": 2, "style_weights": {}}
+{"lemma": "건강", "pos": "NNG", "style_tags": ["meaning_healing"], "base_score": 2, "style_weights": {}}
+{"lemma": "걸", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "검", "pos": "NNG", "style_tags": ["meaning_judgment", "meaning_destruction", "elements_metal"], "base_score": 4, "style_weights": {}}
+{"lemma": "검", "pos": "VA", "style_tags": ["elements_dark"], "base_score": 3, "style_weights": {}}
+{"lemma": "검은색", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 3, "style_weights": {}}
+{"lemma": "검정", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 3, "style_weights": {}}
+{"lemma": "것", "pos": "NNB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "겨울", "pos": "NNG", "style_tags": ["elements_ice", "other_time"], "base_score": 4, "style_weights": {}}
+{"lemma": "격렬", "pos": "XR", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "격정", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "결", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "결단코", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 3, "style_weights": {}}
+{"lemma": "결정체", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "경계", "pos": "NNG", "style_tags": ["other_space"], "base_score": 5, "style_weights": {}}
+{"lemma": "계시", "pos": "VV", "style_tags": ["meaning_fate"], "base_score": 6, "style_weights": {}}
+{"lemma": "계약", "pos": "NNG", "style_tags": ["meaning_contract"], "base_score": 5, "style_weights": {}}
+{"lemma": "고동", "pos": "NNG", "style_tags": ["elements_sound"], "base_score": 5, "style_weights": {}}
+{"lemma": "고요", "pos": "NNG", "style_tags": ["elements_sound"], "base_score": 5, "style_weights": {}}
+{"lemma": "고통", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "곳", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "공격", "pos": "NNG", "style_tags": ["meaning_destrction"], "base_score": 2, "style_weights": {}}
+{"lemma": "공기", "pos": "NNG", "style_tags": ["elements_wind"], "base_score": 3, "style_weights": {}}
+{"lemma": "공주", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 7, "style_weights": {}}
+{"lemma": "공허", "pos": "XR", "style_tags": ["other_space", "elements_dark"], "base_score": 5, "style_weights": {}}
+{"lemma": "과", "pos": "JC", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "과", "pos": "JKB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "관장", "pos": "NNG", "style_tags": ["meaning_possession"], "base_score": 6, "style_weights": {}}
+{"lemma": "관통", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 4, "style_weights": {}}
+{"lemma": "광기", "pos": "NNG", "style_tags": ["meaning_curse"], "base_score": 7, "style_weights": {}}
+{"lemma": "굉장", "pos": "XR", "style_tags": ["diction_emphasis"], "base_score": 0, "style_weights": {}}
+{"lemma": "구하", "pos": "VV", "style_tags": ["meaning_protecton"], "base_score": 3, "style_weights": {}}
+{"lemma": "구현", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "굴", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "궁극", "pos": "NNG", "style_tags": ["diction_superlative"], "base_score": 5, "style_weights": {}}
+{"lemma": "귀", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "그", "pos": "IC", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "아", "pos": "IC", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "그", "pos": "MM", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "그대", "pos": "NP", "style_tags": ["diction_archaic"], "base_score": 3, "style_weights": {}}
+{"lemma": "그래비티", "pos": "NNP", "style_tags": ["other_space"], "base_score": 4, "style_weights": {}}
+{"lemma": "그리", "pos": "MAG", "style_tags": [], "base_score": 3, "style_weights": {"diction_archaic": 0.2}}
+{"lemma": "그리디", "pos": "NNG", "style_tags": ["meaning_possession"], "base_score": 3, "style_weights": {}}
+{"lemma": "그저", "pos": "MAG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "근원", "pos": "NNG", "style_tags": ["meaning_life"], "base_score": 5, "style_weights": {"meaning_awakening": 0.2}}
+{"lemma": "금", "pos": "NNG", "style_tags": ["elements_metal"], "base_score": 2, "style_weights": {}}
+{"lemma": "금색", "pos": "NNG", "style_tags": ["elements_metal"], "base_score": 3, "style_weights": {"elements_light": 0.2}}
+{"lemma": "기어오르", "pos": "VV", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "기억", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "기적", "pos": "NNG", "style_tags": ["meaning_blessing"], "base_score": 4, "style_weights": {}}
+{"lemma": "길", "pos": "VA", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "깃들", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 5, "style_weights": {}}
+{"lemma": "깃들이", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 5, "style_weights": {}}
+{"lemma": "깊", "pos": "VA", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "깨", "pos": "VV", "style_tags": ["meaning_awakening"], "base_score": 4, "style_weights": {"meaning_destruction": 0.1}}
+{"lemma": "깨뜨리", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "깨어나", "pos": "VV", "style_tags": ["meaning_awakening"], "base_score": 5, "style_weights": {}}
+{"lemma": "꺼지", "pos": "VV", "style_tags": ["meaning_banishment"], "base_score": 5, "style_weights": {}}
+{"lemma": "꿈", "pos": "NNG", "style_tags": ["meaning_awakening"], "base_score": 5, "style_weights": {}}
+{"lemma": "꿈꾸", "pos": "VV", "style_tags": ["meaning_awakening"], "base_score": 6, "style_weights": {}}
+{"lemma": "끊임없이", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 3, "style_weights": {}}
+{"lemma": "나", "pos": "NP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "나", "pos": "VV", "style_tags": ["meaning_life"], "base_score": 2, "style_weights": {}}
+{"lemma": "나날이", "pos": "MAG", "style_tags": ["other_time"], "base_score": 3, "style_weights": {}}
+{"lemma": "나타나", "pos": "VV", "style_tags": ["meaning_summon"], "base_score": 4, "style_weights": {"meaning_contract": 0.2}}
+{"lemma": "나타나다", "pos": "VV", "style_tags": ["meaning_summon"], "base_score": 4, "style_weights": {"meaning_contract": 0.2}}
+{"lemma": "난폭", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "날개", "pos": "NNG", "style_tags": ["elements_sky"], "base_score": 4, "style_weights": {}}
+{"lemma": "남김없이", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 3, "style_weights": {}}
+{"lemma": "내", "pos": "VV", "style_tags": ["meaning_sacrifice"], "base_score": 1, "style_weights": {}}
+{"lemma": "내려오", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "내리", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "내리쬐", "pos": "VV", "style_tags": ["elements_light"], "base_score": 5, "style_weights": {}}
+{"lemma": "내리치", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "내면", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "내뿜", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "냉기", "pos": "NNG", "style_tags": ["elements_ice"], "base_score": 3, "style_weights": {}}
+{"lemma": "너", "pos": "NP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "너무나", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 2, "style_weights": {}}
+{"lemma": "너울", "pos": "XR", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "넘나들", "pos": "VV", "style_tags": ["other_space"], "base_score": 3, "style_weights": {}}
+{"lemma": "넘어지", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "년", "pos": "NNB", "style_tags": ["other_time"], "base_score": 0, "style_weights": {}}
+{"lemma": "노라", "pos": "EF", "style_tags": ["diction_archaic"], "base_score": 2, "style_weights": {}}
+{"lemma": "노쇠", "pos": "NNG", "style_tags": ["other_time"], "base_score": 6, "style_weights": {}}
+{"lemma": "녹색", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "뇌제", "pos": "NNG", "style_tags": ["elements_thunder"], "base_score": 6, "style_weights": {}}
+{"lemma": "뇌제", "pos": "NNP", "style_tags": ["elements_thunder"], "base_score": 1, "style_weights": {}}
+{"lemma": "누구", "pos": "NP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "눈", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {"elements_ice": 0.1}}
+{"lemma": "눈동자", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "눈부시", "pos": "VA", "style_tags": ["elements_light"], "base_score": 3, "style_weights": {}}
+{"lemma": "는다", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "니", "pos": "EF", "style_tags": ["diction_archaic"], "base_score": 1, "style_weights": {}}
+{"lemma": "니코니코", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 8, "style_weights": {}}
+{"lemma": "다", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "다가오", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "다른", "pos": "MM", "style_tags": ["diction_comparative"], "base_score": 0, "style_weights": {}}
+{"lemma": "다스리", "pos": "VV", "style_tags": ["meaning_possession"], "base_score": 3, "style_weights": {}}
+{"lemma": "다시", "pos": "MAG", "style_tags": ["other_time"], "base_score": 0, "style_weights": {}}
+{"lemma": "다크니스", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 5, "style_weights": {}}
+{"lemma": "단단하", "pos": "VA", "style_tags": [], "base_score": 2, "style_weights": {"meaning_suppression": 0.2, "meaning_protection": 0.2}}
+{"lemma": "단죄", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 9, "style_weights": {}}
+{"lemma": "답", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "당신", "pos": "NP", "style_tags": ["diction_honorific"], "base_score": 1, "style_weights": {}}
+{"lemma": "당장", "pos": "MAG", "style_tags": ["other_time"], "base_score": 0, "style_weights": {}}
+{"lemma": "닻", "pos": "NNG", "style_tags": ["meaning_suppression"], "base_score": 3, "style_weights": {}}
+{"lemma": "대", "pos": "NNB", "style_tags": ["diction_superlative"], "base_score": 0, "style_weights": {}}
+{"lemma": "대왕", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 5, "style_weights": {}}
+{"lemma": "대지", "pos": "NNG", "style_tags": ["nature_earth"], "base_score": 3, "style_weights": {}}
+{"lemma": "대하", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "더", "pos": "MAG", "style_tags": ["diction_comparative"], "base_score": 0, "style_weights": {}}
+{"lemma": "더렵히", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "덧없", "pos": "VA", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "덮", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "데리", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "도다", "pos": "EF", "style_tags": ["diction_archaic"], "base_score": 2, "style_weights": {}}
+{"lemma": "도망치", "pos": "VV", "style_tags": ["meaning_banishment"], "base_score": 2, "style_weights": {}}
+{"lemma": "도트", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "독기", "pos": "NNG", "style_tags": ["elements_poison"], "base_score": 4, "style_weights": {}}
+{"lemma": "돌려놓", "pos": "VV", "style_tags": ["meaning_purification"], "base_score": 3, "style_weights": {}}
+{"lemma": "돌리", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "돌아가", "pos": "VV", "style_tags": ["meaning_banishment"], "base_score": 3, "style_weights": {}}
+{"lemma": "동", "pos": "NNG", "style_tags": ["elements_metal"], "base_score": 1, "style_weights": {}}
+{"lemma": "동료", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "동지", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "되", "pos": "VV", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "되다", "pos": "VV", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "되찾", "pos": "VV", "style_tags": ["meaning_possession"], "base_score": 4, "style_weights": {}}
+{"lemma": "두", "pos": "MM", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "두려워하", "pos": "VV", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "두르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "뒤덮", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "뒤덮이", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "드", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "드러내", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "들리", "pos": "VV", "style_tags": ["elements_sound"], "base_score": 3, "style_weights": {}}
+{"lemma": "들어오", "pos": "VV", "style_tags": ["other_space"], "base_score": 3, "style_weights": {}}
+{"lemma": "들어주", "pos": "VV", "style_tags": ["elements_sound"], "base_score": 3, "style_weights": {}}
+{"lemma": "들이밀", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "등", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {"elements_light": 0.1}}
+{"lemma": "등불", "pos": "NNG", "style_tags": ["elements_light"], "base_score": 3, "style_weights": {}}
+{"lemma": "따뜻", "pos": "XR", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "따르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "따스", "pos": "XR", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "따스하", "pos": "VA", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "땅", "pos": "NNG", "style_tags": ["nature_earth"], "base_score": 2, "style_weights": {}}
+{"lemma": "때", "pos": "NNG", "style_tags": ["other_time"], "base_score": 0, "style_weights": {}}
+{"lemma": "때리", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 3, "style_weights": {}}
+{"lemma": "떨어지", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "라", "pos": "EF", "style_tags": ["diction_imperative"], "base_score": 1, "style_weights": {}}
+{"lemma": "라이트", "pos": "NNG", "style_tags": ["elements_light"], "base_score": 5, "style_weights": {}}
+{"lemma": "라이트닝", "pos": "NNP", "style_tags": ["elements_thunder"], "base_score": 2, "style_weights": {}}
+{"lemma": "라틸트", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "락스", "pos": "NNP", "style_tags": ["elements_poison"], "base_score": 1, "style_weights": {}}
+{"lemma": "랄라", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "랜서", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "러블리", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "레드", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {"elements_fire": 0.2, "elements_light": 0.2}}
+{"lemma": "레이스", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "레이트", "pos": "NNP", "style_tags": ["other_time"], "base_score": 1, "style_weights": {}}
+{"lemma": "로", "pos": "JKB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "루루핑", "pos": "NNG", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "루비아", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "리라", "pos": "EF", "style_tags": ["diction_archaic"], "base_score": 2, "style_weights": {}}
+{"lemma": "리얼", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "마법", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "마법사", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 4, "style_weights": {}}
+{"lemma": "마법소녀", "pos": "NNP", "style_tags": ["meaning_humanoid"], "base_score": 7, "style_weights": {}}
+{"lemma": "마음", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "마인드", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "마족", "pos": "NNP", "style_tags": ["meaning_nonhumanoid"], "base_score": 6, "style_weights": {}}
+{"lemma": "마천루", "pos": "NNG", "style_tags": ["elements_sky", "other_space"], "base_score": 5, "style_weights": {}}
+{"lemma": "막", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 2, "style_weights": {"meaning_protection": 0.1}}
+{"lemma": "만", "pos": "NNP", "style_tags": ["nature_ocean"], "base_score": 0, "style_weights": {}}
+{"lemma": "만끽", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "만물", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "만상", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "만큼", "pos": "JKB", "style_tags": ["diction_comparative"], "base_score": 0, "style_weights": {}}
+{"lemma": "말", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "망자", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 4, "style_weights": {}}
+{"lemma": "맥", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "맹목", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "맹세", "pos": "NNG", "style_tags": ["meaning_contract"], "base_score": 4, "style_weights": {}}
+{"lemma": "먹어치우", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "메구밍", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "메모", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "메모리", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "메아리", "pos": "NNG", "style_tags": ["elements_sound"], "base_score": 3, "style_weights": {}}
+{"lemma": "메이크", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "명", "pos": "NNG", "style_tags": ["diction_imperative"], "base_score": 5, "style_weights": {}}
+{"lemma": "명하", "pos": "VV", "style_tags": ["diction_imperative"], "base_score": 5, "style_weights": {}}
+{"lemma": "모두", "pos": "MAG", "style_tags": ["diction_emphasis"], "base_score": 0, "style_weights": {}}
+{"lemma": "모든", "pos": "MM", "style_tags": ["diction_emphasis"], "base_score": 0, "style_weights": {}}
+{"lemma": "모습", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "목", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "몸", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "무", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {"meaning_banishment": 0.3, "other_space": 0.4}}
+{"lemma": "무게", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "무류", "pos": "NNP", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "무찌르", "pos": "VV", "style_tags": ["meaning_judgment"], "base_score": 3, "style_weights": {}}
+{"lemma": "무한", "pos": "NNG", "style_tags": ["diction_emphasis"], "base_score": 3, "style_weights": {}}
+{"lemma": "무형", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "묶", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 2, "style_weights": {}}
+{"lemma": "물", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 2, "style_weights": {}}
+{"lemma": "물들", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "물들이", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "물리치", "pos": "VV", "style_tags": ["meaning_banishment"], "base_score": 3, "style_weights": {}}
+{"lemma": "물방울", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 3, "style_weights": {}}
+{"lemma": "미라클", "pos": "NNP", "style_tags": ["meaning_blessing"], "base_score": 3, "style_weights": {}}
+{"lemma": "믿음", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {"meaning_fate": 0.2}}
+{"lemma": "밀려오", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "바꾸", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "바다", "pos": "NNG", "style_tags": ["nature_ocean"], "base_score": 3, "style_weights": {}}
+{"lemma": "바닥", "pos": "NNG", "style_tags": ["other_space"], "base_score": 2, "style_weights": {}}
+{"lemma": "바라", "pos": "VV", "style_tags": ["meaning_entreat"], "base_score": 4, "style_weights": {}}
+{"lemma": "바람", "pos": "NNG", "style_tags": ["elements_wind"], "base_score": 2, "style_weights": {"meaning_entreat": 0.1}}
+{"lemma": "바큥부큥", "pos": "NNG", "style_tags": ["diction_mimetic"], "base_score": 2, "style_weights": {}}
+{"lemma": "반역", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "밤", "pos": "NNG", "style_tags": ["other_time"], "base_score": 3, "style_weights": {"elements_dark": 0.2}}
+{"lemma": "방치", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "방패", "pos": "NNG", "style_tags": ["meaning_protection", "elements_metal"], "base_score": 4, "style_weights": {}}
+{"lemma": "배", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "배반", "pos": "NNG", "style_tags": ["meaning_contract"], "base_score": 7, "style_weights": {}}
+{"lemma": "버닝", "pos": "NNP", "style_tags": ["elements_fire"], "base_score": 2, "style_weights": {}}
+{"lemma": "버리", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "버스트", "pos": "NNP", "style_tags": ["elements_fire"], "base_score": 2, "style_weights": {}}
+{"lemma": "번", "pos": "NNB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "벌", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 3, "style_weights": {}}
+{"lemma": "법", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 3, "style_weights": {}}
+{"lemma": "벗어나", "pos": "VV", "style_tags": ["meaning_suppression"], "base_score": 3, "style_weights": {}}
+{"lemma": "베이킹", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "변신", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "변하", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "별", "pos": "NNG", "style_tags": ["nature_sky"], "base_score": 3, "style_weights": {}}
+{"lemma": "병", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {"meaning_suppression": 0.2}}
+{"lemma": "보", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "보다", "pos": "JKB", "style_tags": ["diction_comparative"], "base_score": 0, "style_weights": {}}
+{"lemma": "보이", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "보호막", "pos": "NNG", "style_tags": ["meaning_protection"], "base_score": 4, "style_weights": {}}
+{"lemma": "본", "pos": "MM", "style_tags": ["diction_archaic"], "base_score": 3, "style_weights": {}}
+{"lemma": "본류", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 7, "style_weights": {}}
+{"lemma": "본색", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "볼", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "봉인", "pos": "NNG", "style_tags": ["meaning_suppression"], "base_score": 6, "style_weights": {}}
+{"lemma": "부디", "pos": "MAG", "style_tags": ["diction_honorific", "diction_emphasis"], "base_score": 2, "style_weights": {}}
+{"lemma": "부르", "pos": "VV", "style_tags": ["meaning_summon"], "base_score": 3, "style_weights": {}}
+{"lemma": "부름", "pos": "NNG", "style_tags": ["meaning_summon"], "base_score": 3, "style_weights": {}}
+{"lemma": "부수", "pos": "VV", "style_tags": ["meaning_destruction"], "base_score": 3, "style_weights": {}}
+{"lemma": "부여", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "분노", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {"meaning_destruction": 0.1, "meaning_judgment": 0.2, "meaning_curse": 0.2, "meaning_protection": 0.3}}
+{"lemma": "불", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "불길", "pos": "XR", "style_tags": ["elements_fire"], "base_score": 4, "style_weights": {}}
+{"lemma": "불꽃", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 4, "style_weights": {}}
+{"lemma": "불러내", "pos": "VV", "style_tags": ["meaning_summon"], "base_score": 3, "style_weights": {}}
+{"lemma": "불러일으키", "pos": "VV", "style_tags": ["meaning_summon"], "base_score": 5, "style_weights": {}}
+{"lemma": "불사르", "pos": "VV", "style_tags": ["elements_fire"], "base_score": 5, "style_weights": {}}
+{"lemma": "불씨", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 4, "style_weights": {}}
+{"lemma": "불타", "pos": "VV", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "불타오르", "pos": "VV", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "불태우", "pos": "VV", "style_tags": ["elements_fire"], "base_score": 3, "style_weights": {}}
+{"lemma": "붉", "pos": "VA", "style_tags": ["elements_fire"], ",base_score": 2, "style_weights": {}}
+{"lemma": "붉은색", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 2, "style_weights": {}}
+{"lemma": "붕괴", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 6, "style_weights": {}}
+{"lemma": "붙이", "pos": "VV", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "브레이크", "pos": "NNG", "style_tags": ["meaning_suppression"], "base_score": 1, "style_weights": {}}
+{"lemma": "블라스트", "pos": "NNG", "style_tags": ["elements_fire", "meaning_destruction"], "base_score": 2, "style_weights": {}}
+{"lemma": "블래스트", "pos": "NNP", "style_tags": ["elements_fire", "meaning_destruction"], "base_score": 2, "style_weights": {}}
+{"lemma": "블리자드", "pos": "NNP", "style_tags": ["elements_ice"], "base_score": 2, "style_weights": {}}
+{"lemma": "비", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 2, "style_weights": {}}
+{"lemma": "비", "pos": "VV", "style_tags": ["other_space"], "base_score": 2, "style_weights": {}}
+{"lemma": "비견", "pos": "NNG", "style_tags": ["diction_comparative"], "base_score": 4, "style_weights": {}}
+{"lemma": "비늘", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {"elements_water": 0.2}}
+{"lemma": "빌", "pos": "VV", "style_tags": ["meaning_entreat"], "base_score": 6, "style_weights": {}}
+{"lemma": "빌리", "pos": "VV", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "빙하", "pos": "NNG", "style_tags": ["elements_ice"], "base_score": 5, "style_weights": {}}
+{"lemma": "빛", "pos": "NNG", "style_tags": ["elements_light"], "base_score": 3, "style_weights": {}}
+{"lemma": "빛나", "pos": "VV", "style_tags": ["elements_light"], "base_score": 3, "style_weights": {}}
+{"lemma": "빠지", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "뽀빠뽀빠", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "뽀옹뽀옹", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "뿌리", "pos": "NNG", "style_tags": ["nature_forest"], "base_score": 2, "style_weights": {}}
+{"lemma": "뿌슝빠슝", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "뿜", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {"elements": 0.5}}
+{"lemma": "사계", "pos": "NNP", "style_tags": ["other_time"], "base_score": 3, "style_weights": {}}
+{"lemma": "사랑", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {"elements_fire": 0.2}}
+{"lemma": "사악", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 6, "style_weights": {}}
+{"lemma": "사용자", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 2, "style_weights": {}}
+{"lemma": "사자", "pos": "NNG", "style_tags": ["meaning_nonhumanoid"], "base_score": 3, "style_weights": {}}
+{"lemma": "살", "pos": "VV", "style_tags": ["meaning_life"], "base_score": 3, "style_weights": {}}
+{"lemma": "살아가", "pos": "VV", "style_tags": ["meaning_life"], "base_score": 4, "style_weights": {}}
+{"lemma": "삶", "pos": "NNG", "style_tags": ["meaning_life"], "base_score": 4, "style_weights": {}}
+{"lemma": "삼키", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "상승", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "상처", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {"meaning_healing": 0.3}}
+{"lemma": "생명", "pos": "NNG", "style_tags": ["meaning_life"], "base_score": 6, "style_weights": {}}
+{"lemma": "샤", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "샤랄라", "pos": "NNG", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "샤인", "pos": "NNP", "style_tags": ["elements_light"], "base_score": 1, "style_weights": {}}
+{"lemma": "서", "pos": "JKB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "서", "pos": "VV", "style_tags": ["other_space"], "base_score": 2, "style_weights": {}}
+{"lemma": "서러움", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "서리", "pos": "NNG", "style_tags": ["elements_ice"], "base_score": 4, "style_weights": {}}
+{"lemma": "설원", "pos": "NNG", "style_tags": ["nature_earth"], "base_score": 4, "style_weights": {"elements_ice": 0.5}}
+{"lemma": "섬광", "pos": "NNG", "style_tags": ["elements_light"], "base_score": 6, "style_weights": {"other_time": 0.2}}
+{"lemma": "성", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "성룡", "pos": "NNP", "style_tags": ["meaning_nonhumanoid"], "base_score": 2, "style_weights": {}}
+{"lemma": "세", "pos": "MM", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "세계", "pos": "NNG", "style_tags": ["other_space"], "base_score": 6, "style_weights": {}}
+{"lemma": "세일", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "소", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "소다", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "소리", "pos": "NNG", "style_tags": ["elements_sound"], "base_score": 3, "style_weights": {}}
+{"lemma": "소서", "pos": "EF", "style_tags": ["diction_archaic", "diction_honorific"], "base_score": 2, "style_weights": {}}
+{"lemma": "소서", "pos": "NNG", "style_tags": ["other_time"], "base_score": 3, "style_weights": {}}
+{"lemma": "소울", "pos": "NNP", "style_tags": ["meaning_humanoid"], "base_score": 2, "style_weights": {}}
+{"lemma": "소원", "pos": "NNG", "style_tags": ["meaning_entreat"], "base_score": 5, "style_weights": {}}
+{"lemma": "소중", "pos": "XR", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "소환", "pos": "NNG", "style_tags": ["meaning_summon"], "base_score": 8, "style_weights": {}}
+{"lemma": "속", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "속죄", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 7, "style_weights": {}}
+{"lemma": "손", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "손길", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "손톱", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "송곳니", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "쇠사슬", "pos": "NNG", "style_tags": ["meaning_suppression"], "base_score": 8, "style_weights": {}}
+{"lemma": "수", "pos": "NNB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "수", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "수단", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "순백", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {"elements_ice": 0.3}}
+{"lemma": "숨결", "pos": "NNG", "style_tags": ["meaning_life"], "base_score": 7, "style_weights": {}}
+{"lemma": "숨기", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {"meaning_protection": 0.2}}
+{"lemma": "쉴드", "pos": "NNG", "style_tags": ["meaning_protection"], "base_score": 6, "style_weights": {}}
+{"lemma": "스", "pos": "VV", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "스로", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "스르륵", "pos": "MAG", "style_tags": ["diction_mimetic"], "base_score": 3, "style_weights": {}}
+{"lemma": "스마일", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "스매쉬", "pos": "NNP", "style_tags": ["meaning_destruction"], "base_score": 1, "style_weights": {}}
+{"lemma": "스매시", "pos": "NNP", "style_tags": ["meaning_destruction"], "base_score": 1, "style_weights": {}}
+{"lemma": "스윗", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "스치", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "스카우트", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "스크린", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "스타", "pos": "NNG", "style_tags": ["nature_sky"], "base_score": 5, "style_weights": {}}
+{"lemma": "스토어", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "스톤", "pos": "NNP", "style_tags": ["elements_earth"], "base_score": 2, "style_weights": {}}
+{"lemma": "스톰", "pos": "NNP", "style_tags": ["elements_wind"], "base_score": 2, "style_weights": {}}
+{"lemma": "스피어", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "슬라이스", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "슬픔", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "시", "pos": "VA", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "시간", "pos": "NNG", "style_tags": ["other_time"], "base_score": 8, "style_weights": {}}
+{"lemma": "시라드", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "시크", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "신", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 8, "style_weights": {"meaning_blessing": 0.2, "meaning_entreat": 0.3}}
+{"lemma": "신념", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "신뢰", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "신성", "pos": "NNG", "style_tags": ["meaning_blessing"], "base_score": 7, "style_weights": {}}
+{"lemma": "신성", "pos": "XR", "style_tags": ["meaning_blessing"], "base_score": 7, "style_weights": {}}
+{"lemma": "싫어하", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "심연", "pos": "NNG", "style_tags": ["other_space", "elements_dark"], "base_score": 9, "style_weights": {}}
+{"lemma": "심판", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 8, "style_weights": {}}
+{"lemma": "싹싹", "pos": "MAG", "style_tags": ["diction_mimetic"], "base_score": 4, "style_weights": {}}
+{"lemma": "쓰", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "쓰라리", "pos": "VA", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "쓱", "pos": "MAG", "style_tags": ["diction_mimetic"], "base_score": 2, "style_weights": {}}
+{"lemma": "쓸", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "쓸어내리", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {"elements_water": 0.2}}
+{"lemma": "씩씩하", "pos": "VA", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "아", "pos": "JKV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "아래", "pos": "NNG", "style_tags": ["other_space"], "base_score": 1, "style_weights": {}}
+{"lemma": "아무", "pos": "NP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "아아", "pos": "IC", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "아이", "pos": "NNG", "style_tags": ["meaning_humanoid"], "base_score": 3, "style_weights": {}}
+{"lemma": "아이스", "pos": "NNG", "style_tags": ["elements_ice"], "base_score": 2, "style_weights": {}}
+{"lemma": "아이시클", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "악몽", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {"meaning_curse": 0.1}}
+{"lemma": "악의", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "안", "pos": "NNG", "style_tags": ["other_space"], "base_score": 1, "style_weights": {}}
+{"lemma": "안개", "pos": "NNG", "style_tags": ["nature_sky"], "base_score": 5, "style_weights": {}}
+{"lemma": "안식", "pos": "NNG", "style_tags": ["meaning_healing"], "base_score": 7, "style_weights": {}}
+{"lemma": "안티", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "앓", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "암흑", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 7, "style_weights": {}}
+{"lemma": "압도", "pos": "NNG", "style_tags": ["diction_superlative"], "base_score": 5, "style_weights": {}}
+{"lemma": "앙", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "앞", "pos": "NNG", "style_tags": ["other_space"], "base_score": 1, "style_weights": {}}
+{"lemma": "야", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "얍", "pos": "NNP", "style_tags": ["diction_mimetic"], "base_score": 1, "style_weights": {}}
+{"lemma": "양", "pos": "MM", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "양갱", "pos": "NNP", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "양식", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "양심", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "어", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "어둠", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 7, "style_weights": {}}
+{"lemma": "어떤", "pos": "MM", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "어라", "pos": "EF", "style_tags": ["diction_imperative"], "base_score": 1, "style_weights": {}}
+{"lemma": "어리석", "pos": "VA", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "어머니", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "어스", "pos": "NNP", "style_tags": ["elements_earth"], "base_score": 2, "style_weights": {}}
+{"lemma": "어큐뮬레이트", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "얼", "pos": "VV", "style_tags": ["elements_ice"], "base_score": 3, "style_weights": {}}
+{"lemma": "얼리", "pos": "VV", "style_tags": ["elements_ice"], "base_score": 4, "style_weights": {}}
+{"lemma": "얼어붙", "pos": "VV", "style_tags": ["elements_ice"], "base_score": 5, "style_weights": {}}
+{"lemma": "얼음", "pos": "NNG", "style_tags": ["elements_ice"], "base_score": 3, "style_weights": {}}
+{"lemma": "업", "pos": "NNG", "style_tags": ["meaning_judgment"], "base_score": 6, "style_weights": {}}
+{"lemma": "없", "pos": "VA", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "에", "pos": "JKB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "에게", "pos": "JKB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "에로우", "pos": "NNG", "style_tags": ["meaning_destruction"], "base_score": 5, "style_weights": {}}
+{"lemma": "에서", "pos": "JKB", "style_tags": ["other_space"], "base_score": 1, "style_weights": {}}
+{"lemma": "에어", "pos": "NNP", "style_tags": ["elements_wind"], "base_score": 2, "style_weights": {}}
+{"lemma": "에이지", "pos": "NNP", "style_tags": ["other_time"], "base_score": 1, "style_weights": {}}
+{"lemma": "에이징", "pos": "NNG", "style_tags": ["other_time"], "base_score": 5, "style_weights": {}}
+{"lemma": "에코", "pos": "NNG", "style_tags": ["elements_sound"], "base_score": 1, "style_weights": {}}
+{"lemma": "에코", "pos": "NNP", "style_tags": ["elements_sound"], "base_score": 1, "style_weights": {}}
+{"lemma": "엑사", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "엑소더스", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "엑소시스트", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "엑스", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "엣지", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "여", "pos": "EF", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "여", "pos": "JKV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "여기", "pos": "NP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "여신", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "여울", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "연주", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "열", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "열기", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "열리", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "열쇠", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "염", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "영감", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "영겁", "pos": "NNG", "style_tags": ["other_time"], "base_score": 8, "style_weights": {}}
+{"lemma": "영혼", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "예뻐질래", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "예쁘", "pos": "VA", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "오", "pos": "EF", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "오", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "오너", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "오래", "pos": "VA", "style_tags": ["other_time"], "base_score": 3, "style_weights": {}}
+{"lemma": "오르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "오만", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "옥시", "pos": "NNP", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "올라가", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "올리", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "와", "pos": "JC", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "와", "pos": "JKB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "와이즈", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "왕", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "왕국", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "왕녀", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "왕자", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "왜곡", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "왜소", "pos": "XR", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "외침", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "용", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "용맹", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "용장", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "우뚝", "pos": "MAG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "우리", "pos": "NP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "우유", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "울", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "울리", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "웃음", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "웅대", "pos": "XR", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "워터", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 2, "style_weights": {}}
+{"lemma": "워터캐논", "pos": "NNG", "style_tags": ["elements_water"], "base_score": 5, "style_weights": {}}
+{"lemma": "원망", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "원초", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "원하", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "월", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "웨이브", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "위대", "pos": "XR", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "위력", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "위엄", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "유구", "pos": "XR", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "육체", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "으라", "pos": "EF", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "으로", "pos": "JKB", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "으로부터", "pos": "JKB", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "은", "pos": "NNP", "style_tags": ["elements_metal"], "base_score": 3, "style_weights": {}}
+{"lemma": "은폐", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "은혜", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "을", "pos": "NNG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "을지어다", "pos": "EF", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "응하", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "의", "pos": "JKG", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "이", "pos": "MM", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "이것", "pos": "NP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "이끌", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "이름", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "이여", "pos": "JKV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "이제", "pos": "NNG", "style_tags": ["other_time"], "base_score": 2, "style_weights": {}}
+{"lemma": "이치", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "익스", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "인류", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "인사이트", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "일", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "일격", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "일깨우", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "일어나", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "잃어버리", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "있", "pos": "VA", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "있", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "잊히", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "자", "pos": "EF", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "자", "pos": "NNB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "자라나", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "자비심", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "자신", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "자애", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "자양", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "작", "pos": "VA", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "잠", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "잠들", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "장막", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "장엄", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "잿더미", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 7, "style_weights": {}}
+{"lemma": "저기", "pos": "NP", "style_tags": ["other_space"], "base_score": 1, "style_weights": {}}
+{"lemma": "저자", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "적", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "전개", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "전달", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "전룡문", "pos": "NNP", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "절규", "pos": "NNP", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "정령", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "정화", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "조용히", "pos": "MAG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "조화", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "존재", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "종말", "pos": "NNG", "style_tags": ["meanig_death"], "base_score": 8, "style_weights": {}}
+{"lemma": "주", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "주먹", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "주문", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "주파수", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "죽", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "죽음", "pos": "NNG", "style_tags": ["meaning_death"], "base_score": 5, "style_weights": {}}
+{"lemma": "줄기", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "중", "pos": "NNB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "쥐", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "즈큥도큥", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "증폭", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "지", "pos": "NNB", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "지", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "지금", "pos": "MAG", "style_tags": ["other_time"], "base_score": 3, "style_weights": {}}
+{"lemma": "지금", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "지나가", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "지니", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "지르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "지배", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "지어다", "pos": "EF", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "지옥", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "지팡이", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "지혜", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "진실", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "진정", "pos": "XR", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "진홍", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "짐승", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "짜잔", "pos": "IC", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "짭짭", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "쫓", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "쫓겨나", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "찌르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "착하", "pos": "VA", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "처럼", "pos": "JKB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "천공", "pos": "NNG", "style_tags": ["other_space"], "base_score": 6, "style_weights": {}}
+{"lemma": "천사", "pos": "NNG", "style_tags": ["elements_blessing", "elements_judment"], "base_score": 5, "style_weights": {}}
+{"lemma": "천연", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "천지", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "천직", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "철퇴", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "청령", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "체리", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "쳐들", "pos": "VV", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "초토", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "최강", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "최고", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "최대", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "추억", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "춤추", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "충의", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "취성", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "치", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "치유", "pos": "NNG", "style_tags": ["meaning_healing"], "base_score": 5, "style_weights": {}}
+{"lemma": "칠흑", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 5, "style_weights": {}}
+{"lemma": "침묵", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "카드", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "카와이", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "카타클리즘", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "칼날", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "캄", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "캐논", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "캡슐", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "커프스", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "큐믈로님버스", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "크로우", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "클린", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "키우", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "타도", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "타오르", "pos": "VV", "style_tags": ["elements_fire"], "base_score": 4, "style_weights": {}}
+{"lemma": "탁류", "pos": "NNP", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "탄생", "pos": "NNG", "style_tags": ["meaning_life"], "base_score": 5, "style_weights": {}}
+{"lemma": "탄식", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "탐욕", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "태양", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 6, "style_weights": {}}
+{"lemma": "태우", "pos": "VV", "style_tags": ["elements_fire"], ",base_score": 4, "style_weights": {}}
+{"lemma": "토", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "톤", "pos": "NNB", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "통곡", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "파괴", "pos": "NNG", "style_tags": ["meaning_destruecion"], "base_score": 7, "style_weights": {}}
+{"lemma": "파멸", "pos": "NNG", "style_tags": ["meaning_destruecion"], "base_score": 8, "style_weights": {}}
+{"lemma": "파묻히", "pos": "VV", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "파워", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "파이어", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 2, "style_weights": {}}
+{"lemma": "팔", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "패", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "펑", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "펠기우스", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "펼치", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "평등", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "포개", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "포트리스", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "폭렬", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 9, "style_weights": {}}
+{"lemma": "폭염", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 7, "style_weights": {}}
+{"lemma": "폭주", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "폭풍", "pos": "NNG", "style_tags": ["elements_wind"], "base_score": 6, "style_weights": {}}
+{"lemma": "표백", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "표효", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "푸딩", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "풀", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "플래쉬", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "플레이", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "플레임", "pos": "NNP", "style_tags": ["elements_fire"], "base_score": 2, "style_weights": {}}
+{"lemma": "플로", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "피", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "피카피카", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "필드", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "필러", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "핏물", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "하늘", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "하이", "pos": "NNG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "하트", "pos": "NNG", "style_tags": [], "base_score": 6, "style_weights": {}}
+{"lemma": "한", "pos": "MM", "style_tags": [], "base_score": 0, "style_weights": {}}
+{"lemma": "한", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "함께", "pos": "MAG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "합치", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "항해", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "해제", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "허", "pos": "VV", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "허망", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "허용", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "현", "pos": "NNP", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "형체", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "혼돈", "pos": "NNG", "style_tags": ["elements_dark"], "base_score": 7, "style_weights": {}}
+{"lemma": "혼란", "pos": "NNG", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "혼합", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "홍", "pos": "NNP", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "홍마", "pos": "NNG", "style_tags": [], "base_score": 8, "style_weights": {}}
+{"lemma": "화", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "화염", "pos": "NNG", "style_tags": ["elements_fire"], "base_score": 5, "style_weights": {}}
+{"lemma": "화이트", "pos": "NNG", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "환하", "pos": "VA", "style_tags": ["elements_light"], "base_score": 4, "style_weights": {}}
+{"lemma": "활짝", "pos": "MAG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "황혼", "pos": "NNG", "style_tags": ["other_time"], ",base_score": 8, "style_weights": {}}
+{"lemma": "회오리", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma": "후룡문", "pos": "NNP", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "후루룩", "pos": "MAG", "style_tags": [], "base_score": 1, "style_weights": {}}
+{"lemma": "흉포", "pos": "XR", "style_tags": [], "base_score": 7, "style_weights": {}}
+{"lemma": "흐르", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "흐름", "pos": "NNG", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "흑", "pos": "NNG", "style_tags": [], "base_score": 2, "style_weights": {}}
+{"lemma": "흔들리", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "흘러가", "pos": "VV", "style_tags": [], "base_score": 3, "style_weights": {}}
+{"lemma": "흘려보내", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "흩뿌리", "pos": "VV", "style_tags": [], "base_score": 4, "style_weights": {}}
+{"lemma": "희망", "pos": "NNG", "style_tags": ["meaning_blessing"], "base_score": 8, "style_weights": {}}
+{"lemma": "힐링", "pos": "NNP", "style_tags": ["meaning_healing"], "base_score": 3, "style_weights": {}}
+{"lemma": "힘", "pos": "NNG", "style_tags": [], "base_score": 5, "style_weights": {}}
+{"lemma":"충격","pos":"NNG","base_score":2,"style_tags":["meaning_destruction"],"style_weights":{}}
+{"lemma":"아군","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"겨냥","pos":"NNG","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"시도","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"고요한","pos":"NNP","base_score":4,"style_tags":["elements_sound"],"style_weights":{}}
+{"lemma":"서리여","pos":"NNG","base_score":4,"style_tags":["elements_ice"],"style_weights":{}}
+{"lemma":"창끝","pos":"NNG","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"베","pos":"VV","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"연속","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"테라스","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"호흡","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"지진","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"신라","pos":"NNP","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"덮치","pos":"VV","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"금빛","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"응답","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"빙","pos":"MAG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"결의","pos":"NNG","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"가하","pos":"VV","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"어요","pos":"EF","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"방식","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"초크","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"사고","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"달력","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"아침","pos":"NNG","base_score":2,"style_tags":["other_time"],"style_weights":{}}
+{"lemma":"고치","pos":"VV","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"만약","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"그래서","pos":"MAJ","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"아니면","pos":"MAJ","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"츠쿠요미","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"만들","pos":"VV","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"얼굴","pos":"NNG","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"박스","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"블랙","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"도망가","pos":"VV","base_score":6,"style_tags":[],"style_weights":{}}
+{"lemma":"거든","pos":"EF","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"이거","pos":"NP","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"이상","pos":"NNG","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"아주대","pos":"NNP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"죽이","pos":"VV","base_score":5,"style_tags":[],"style_weights":{}}
+{"lemma":"개","pos":"NNB","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"넣","pos":"VV","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"얘","pos":"NP","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"일부러","pos":"MAG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"전체","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"조금","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"잖아","pos":"EF","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"점심","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"짧","pos":"VA","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"그거","pos":"NP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"뭐","pos":"IC","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"에다","pos":"JKB","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"처리","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"많이","pos":"MAG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"들이","pos":"VV","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"봄봄","pos":"NNP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"빼","pos":"VV","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"다음","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"진짜","pos":"MAG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"좋","pos":"VA","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"전화","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"챙기","pos":"VV","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"벽력","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"섬","pos":"NNB","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"중력","pos":"NNG","base_score":5,"style_tags":["other_space","meaning_suppression"],"style_weights":{}}
+{"lemma":"일성","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"울트라","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"캡숑","pos":"NNG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"음력","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"자연","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"조사","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"돗자리","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"크","pos":"VV","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"강","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"나쁘","pos":"VA","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"이태영","pos":"NNP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"먹","pos":"VV","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"감정","pos":"NNG","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"논리","pos":"NNG","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"아마","pos":"MAG","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"날","pos":"VV","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"뽀로로","pos":"NNP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"반","pos":"NNG","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"강화","pos":"NNG","base_score":3,"style_tags":[],"style_weights":{}}
+{"lemma":"불새","pos":"NNP","base_score":4,"style_tags":[],"style_weights":{}}
+{"lemma":"세요","pos":"EF","base_score":1,"style_tags":[],"style_weights":{}}
+{"lemma":"저","pos":"NP","base_score":0,"style_tags":[],"style_weights":{}}
+{"lemma":"ᆸ시오","pos":"EF","base_score":2,"style_tags":[],"style_weights":{}}
+{"lemma":"축복","pos":"NNG","base_score":4,"style_tags":[],"style_weights":{}}

@@ -1,0 +1,8 @@
+node_modules
+.next/cache
+.git
+.gitignore
+Dockerfile
+npm-debug.log
+dist
+.env*

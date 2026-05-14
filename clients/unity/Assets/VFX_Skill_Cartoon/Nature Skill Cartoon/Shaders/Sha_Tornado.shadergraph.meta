@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 9c23d22eede68b547883e43cf88dc867
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 248755
+  packageName: Cartoon VFX_URP
+  packageVersion: 1.0
+  assetPath: Assets/VFX_Skill_Cartoon/Nature Skill Cartoon/Shaders/Sha_Tornado.shadergraph
+  uploadId: 569390

@@ -1,0 +1,87 @@
+# Unity 프로젝트용 .gitignore (Photon Fusion + Vivox)
+
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity cache and temporary files
+*.tmp
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.pidb
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+*.opendb
+*.VC.db
+
+# Unity auto-generated files
+sysinfo.txt
+*.stackdump
+/Assets/AssetStoreTools*
+
+# Visual Studio
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Package Manager
+Packages/package-cache/
+
+# Custom
+NUL
+
+# language-specific
+**/bin/**
+**/obj/**
+**/__pycache__/**
+*.pyc
+
+# build artifacts
+Build/**
+!Build/README.md
+
+# runtime logs
+host-logs/**
+
+# env/secrets
+.env
+infra/compose/.env
+**/secrets/**
+**/jenkins_home/**
+**/certs/**
+
+# 하지만 다음은 포함
+!Assets/**/*.meta
+!ProjectSettings/**
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# 가상환경
+venv/
+env/
+.venv/
+
+**/AI/best.pt

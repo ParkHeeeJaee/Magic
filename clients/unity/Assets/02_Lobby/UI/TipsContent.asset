@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7163ffd586ea7b14d858669591e01f8f, type: 3}
+  m_Name: TipsContent
+  m_EditorClassIdentifier: Assembly-CSharp::TipsContent
+  tips:
+  - tipImage: {fileID: 21300000, guid: 9eb91c4c6bda41044ace20b5eb43d898, type: 3}
+    tipTitle: "\uC54C\uC544\uB450\uBA74 \uC88B\uC740 \uD301!"
+    tipSubtitle: "\uC8FC\uBB38 \uCE90\uC2A4\uD305\uC758 \uD65C\uC6A9\uBC95 !!"
+    tipDescription: "\uC8FC\uBB38\uC2DC\uC804\uC2DC \uC624\uAE00\uAC70\uB9AC\uB294
+      \uB9C8\uBC95\uBCF4\uB2E4\uB294 \uB2E8\uC5B4\uAC00 \uB0AB\uB2E4\uACE0 \uC0DD\uAC01\uD574\uC11C
+      \uBA4B\uC5C6\uAC8C \uB108\uBB34 \uC790\uC8FC \uC601\uCC3D\uD558\uB824\uACE0
+      \uD558\uBA74 \uC2DC\uC804 \uC2E4\uD328\uB85C \uC624\uD788\uB824 \uB370\uBBF8\uC9C0\uB97C
+      \uC785\uC744 \uC218 \uC788\uC73C\uB2C8\uAE4C \uC870\uC2EC\uD560 \uAC83!!"
+  - tipImage: {fileID: 21300000, guid: 9eb91c4c6bda41044ace20b5eb43d898, type: 3}
+    tipTitle: "\uC54C\uC544\uB450\uBA74 \uC88B\uC740 \uD301!"
+    tipSubtitle: "\uC2DC\uC810\uC870\uC808\uC758 \uD301 !!"
+    tipDescription: "\uC6B0\uD074\uB9AD\uC740 \uC2DC\uC810\uC870\uC808\uC758 \uB9C8\uBC95\uC73C\uB85C
+      \uB9C8\uC6B0\uC2A4 \uCEE4\uC11C\uB97C \uBE44\uD65C\uC131\uD654\uD574 \uC2DC\uC810
+      \uC870\uC808\uC744 \uD3B8\uD558\uAC8C \uD574\uC8FC\uB2C8\uAE4C \uB099\uC81C\uC0DD\uC774\uC5B4\uB3C4
+      \uC54C\uC544\uB458 \uAC83!! "
